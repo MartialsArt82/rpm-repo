@@ -1,0 +1,3 @@
+# GitHub repository	RPM asset pattern	Expected RPM name	Architecture
+MartialsArt82/Scripter	scripter-*.x86_64.rpm	scripter	x86_64
+MartialsArt82/MPCR	mpcr-screen-*.noarch.rpm	mpcr-screen	noarch
